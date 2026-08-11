@@ -1,0 +1,39 @@
+
+
+
+.nomes h2{
+    text-align: center;
+}
+
+h2[id]{
+    color: gold;
+}
+
+.nome{
+    color: pink;
+}
+
+h2 + p{
+    color: blue;
+}
+
+#frase1, #frase2{
+    background-color: greenyellow;
+}
+
+button{
+    background-color: red;
+    color: yellow;
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    border: transparent;
+    transition: 0.3s;
+}
+
+button:hover{
+    cursor: pointer;
+    color: rgb(221, 218, 218);
+    background-color: rgb(151, 225, 243);
+    scale: 1.1;
+}

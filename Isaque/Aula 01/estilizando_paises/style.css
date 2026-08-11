@@ -1,0 +1,37 @@
+body{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 0%;
+}
+
+.container{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 20px;
+}
+
+.brasil{
+    background-color: green;
+    color: yellow;
+}
+
+.argentina{
+    background-color: rgb(133, 196, 221);
+    color: white;
+}
+
+.portugal{
+    background-color: red;
+    color: green;
+}
+
+.paises h2{
+    margin: 0;
+}
+
+.paises {
+    width: 200px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

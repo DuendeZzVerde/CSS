@@ -1,0 +1,26 @@
+
+
+
+::selection{
+    color: greenyellow;
+    background-color: green;
+}
+
+
+#frase::first-letter{
+    color: red;
+    font-size: 1.5rem;
+}
+
+.lista li::before{
+    content: " - ";
+}
+
+.lista li:nth-child(1)::before{
+    /* color: var(--color-primaria); */ color: red;
+    
+}
+
+.lista li::marker{
+    color: gold;
+}

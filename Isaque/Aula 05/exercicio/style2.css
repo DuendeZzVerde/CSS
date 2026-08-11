@@ -1,0 +1,38 @@
+body{
+    height: 100;
+    display: ;
+}
+
+.loading{
+
+}
+
+.bolinha{
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border-radius: 50%;
+    
+    animation: subir 0,6s linear ;
+}
+
+.dois{
+    animation-delay: 0,2s;
+}
+.tres{
+    animation-delay: 0,4s;
+}
+
+@keyframes subir{
+    0%{
+        transform: translate(0px);
+    }
+
+    50%{
+        transform: translate(-30px);
+    }
+
+    100%{
+        transform: translate(0px);
+    }
+}

@@ -1,0 +1,65 @@
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.mario{
+    background-image: url(https://static3.moviehub.com.br/fotos/filmes/poster/17115_medio.jpg)
+}
+
+.filme{
+    width: 150px;
+    height: 200px;
+    background-size: cover;
+    border: 3px solid;
+    border-image:
+}
+
+.filme:hover{
+    scale: 1.1;
+    cursor: pointer;
+
+}
+
+.card-filme{
+    width: 150px;
+}
+
+.informacao{
+    display: flex;
+    text-align: right;
+}
+
+.classificaçao{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color: blueviolet;
+    width: 30px;
+    height: 30px;
+}
+
+button{
+    
+}
+
+button:hover{
+    scale: 1.1;
+    cursor: pointer;
+    
+}
+
+.card-filme{
+    scale: 1.1;
+    background-color: saddlebrown;
+}
+
+.filmes{
+    width: 150px;
+    height: 200px;
+    background-size: cover;
+    border: 3px solid;
+    
+}
